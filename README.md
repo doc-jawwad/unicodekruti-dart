@@ -1,2 +1,10 @@
-# unicodekruti-dart
-Convert Hindi text between Unicode and KrutiDev in Dart — by UnicodeKruti (unicodekruti.com)
+# UnicodeKruti Dart
+Convert Hindi text between Unicode and KrutiDev 010.
+Free online converter: https://unicodekruti.com/
+## Install
+dart pub add unicodekruti
+
+
+
+
+
